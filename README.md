@@ -91,7 +91,7 @@ Portfolio repository.
 
 <br/>
 
-<img width="96%" src="https://github-readme-activity-graph.vercel.app/graph?username=Rnasaks&bg_color=090909&color=e6e6e6&line=ff3045&point=ff3045&area=true&hide_border=true" alt="RNASAKS contribution activity graph"/>
+<img width="96%" src="https://gitshine.com/graph?username=Rnasaks&bg_color=090909&color=e6e6e6&line=ff3045&point=ff3045&area=true&hide_border=true" alt="RNASAKS contribution activity graph"/>
 
 </div>
 
@@ -100,7 +100,7 @@ Portfolio repository.
 ## 🏆 GitHub Trophies
 
 <div align="center">
-<img src="https://github-profile-trophy.vercel.app/?username=Rnasaks&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1" width="96%" alt="RNASAKS GitHub trophies"/>
+<img src="https://gitshine.com/trophy?username=Rnasaks&theme=darkhub&no-frame=true&no-bg=true&margin-w=8&row=1" width="96%" alt="RNASAKS GitHub trophies"/>
 </div>
 
 ---
