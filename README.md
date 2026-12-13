@@ -2,7 +2,7 @@
 
 <div align="center">
 
-<img src="assets/rnasaks-red-banner.svg" width="100%" alt="RNASAKS — Red Protocol cyber developer banner"/>
+<img src="rnasaks-profile-banner.jpg" width="100%" alt="RNASAKS — Red Cyberpunk Profile Banner"/>
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=18&duration=2800&pause=900&color=FF3045&center=true&vCenter=true&width=700&lines=BUILD.+CREATE.+EXPLORE.+EVOLVE.;Turning+ideas+into+digital+projects.;Always+learning.+Always+building." alt="Animated RNASAKS introduction"/>
