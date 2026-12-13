@@ -118,7 +118,14 @@ Portfolio repository.
 <div align="center">
 
 <a href="https://github.com/Rnasaks"><img src="https://img.shields.io/badge/GitHub-Follow-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/></a>
-<a href="https://rnasaks0.vercel.app"><img src="https://img.shields.io/badge/Website-Portfolio-8B0018?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio website"/></a>
+<a href="https://rnasaks0.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Website-8B0018?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio website"/></a>
+
+<a href="https://t.me/Rnasaks0"><img src="https://img.shields.io/badge/Telegram-Personal-111111?style=for-the-badge&logo=telegram&logoColor=26A5E4" alt="Telegram personal profile"/></a>
+<a href="https://t.me/bdhackers0"><img src="https://img.shields.io/badge/Telegram-Channel-8B0018?style=for-the-badge&logo=telegram&logoColor=white" alt="Telegram channel"/></a>
+
+<a href="https://www.facebook.com/rnasaks"><img src="https://img.shields.io/badge/Facebook-Connect-111111?style=for-the-badge&logo=facebook&logoColor=1877F2" alt="Facebook profile"/></a>
+<a href="https://www.linkedin.com/in/apurbo-kumer-sarker-18bb26211"><img src="https://img.shields.io/badge/LinkedIn-Connect-8B0018?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn profile"/></a>
+<a href="https://www.instagram.com/rnasaks"><img src="https://img.shields.io/badge/Instagram-Follow-111111?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram profile"/></a>
 
 </div>
 
